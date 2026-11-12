@@ -11,8 +11,10 @@
 ![ICAC 2026](https://img.shields.io/badge/ICAC%202026-Accepted-success)
 ![Licence](https://img.shields.io/badge/licence-academic-blue)
 
-SLIIT · IT4010 Research Project (CDAP) · Wimukthi Gunarathna (IT22244970)
-Supervisor: Mr. Samadhi Rathnayaka · Research group: CoEAI
+SLIIT · IT4010 Research Project (CDAP) · Research group: CoEAI
+
+**Team** — Wimukthi Gunarathna · Sadini Wanniarachchi · Sakindu Rathnasiri · Sivakumar Ranya
+**Supervisor** — Mr. Samadhi Rathnayaka
 
 </div>
 
